@@ -1,0 +1,5 @@
+- Google Machine Learning Crash Course
+- IBM Introduction to Artificial Intelligence
+- Scikit-learn Documentation
+- NumPy Documentation
+- Pandas Documentation
